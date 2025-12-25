@@ -1,0 +1,11 @@
+employee_id,name,department,salary,hire_date,bonus,age,email,location
+1001,Alice Johnson,Engineering,85000,2020-01-15,5000,28,alice.johnson@company.com,New York
+1002,Bob Smith,Sales,65000,2019-06-20,8000,35,bob.smith@company.com,Los Angeles
+1003,Carol White,Engineering,90000,2018-03-10,7000,32,carol.white@company.com,New York
+1004,David Brown,Marketing,60000,2021-02-01,4000,26,david.brown@company.com,Chicago
+1005,Emma Davis,Sales,68000,2020-11-15,9000,29,emma.davis@company.com,Houston
+1006,Frank Miller,Engineering,88000,2019-09-25,6500,33,frank.miller@company.com,New York
+1007,Grace Lee,HR,55000,2017-05-12,3000,40,grace.lee@company.com,Los Angeles
+1008,Henry Wilson,Marketing,62000,2021-04-08,4500,24,henry.wilson@company.com,Chicago
+1009,Iris Martinez,Sales,70000,2020-07-22,9500,30,iris.martinez@company.com,Houston
+1010,Jack Taylor,Engineering,92000,2016-11-03,8000,45,jack.taylor@company.com,New York

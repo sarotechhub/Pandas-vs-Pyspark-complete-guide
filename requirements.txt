@@ -1,0 +1,14 @@
+# Core dependencies for Pandas vs PySpark Reference Implementation
+
+# Data processing
+pandas>=1.3.0
+numpy>=1.20.0
+
+# Distributed computing
+pyspark>=3.0.0
+
+# Optional: For better Parquet support
+pyarrow>=4.0.0
+
+# Optional: For development/testing
+matplotlib>=3.3.0
